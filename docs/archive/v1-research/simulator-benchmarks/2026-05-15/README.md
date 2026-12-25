@@ -62,16 +62,16 @@ Asset and engine reference sources:
 
 Local framework sources:
 
-- `/Users/naem1023/git/game-studio/core/rubrics/game-design-doc-rubric.md`
-- `/Users/naem1023/git/game-studio/core/templates/production/first-playable-proof-contract.md`
-- `/Users/naem1023/git/game-studio/core/references/operational/game-feel.md`
-- `/Users/naem1023/git/game-studio/core/references/operational/level-flow.md`
-- `/Users/naem1023/git/harness/research/comparison-2026-04-05/omx-omc-ecc-gstack-unified-comparison.md`
-- `/Users/naem1023/git/harness/ouroboros/docs/architecture.md`
-- `/Users/naem1023/git/harness/clawhip/docs/event-contract-v1.md`
-- `/Users/naem1023/git/harness/everything-claude-code/agents/gan-planner.md`
-- `/Users/naem1023/git/harness/everything-claude-code/agents/gan-evaluator.md`
-- `/Users/naem1023/git/harness/everything-claude-code/agents/silent-failure-hunter.md`
+- `~/git/game-studio/core/rubrics/game-design-doc-rubric.md`
+- `~/git/game-studio/core/templates/production/first-playable-proof-contract.md`
+- `~/git/game-studio/core/references/operational/game-feel.md`
+- `~/git/game-studio/core/references/operational/level-flow.md`
+- `~/git/harness/research/comparison-2026-04-05/omx-omc-ecc-gstack-unified-comparison.md`
+- `~/git/harness/ouroboros/docs/architecture.md`
+- `~/git/harness/clawhip/docs/event-contract-v1.md`
+- `~/git/harness/everything-claude-code/agents/gan-planner.md`
+- `~/git/harness/everything-claude-code/agents/gan-evaluator.md`
+- `~/git/harness/everything-claude-code/agents/silent-failure-hunter.md`
 
 ## Research Limit
 
